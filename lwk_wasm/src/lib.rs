@@ -44,6 +44,7 @@ mod secret_key;
 #[cfg(all(feature = "serial", target_arch = "wasm32"))]
 mod serial;
 mod signer;
+mod silent_payments;
 mod store;
 #[cfg(feature = "simplicity")]
 mod tweak;
@@ -132,6 +133,7 @@ pub use registry::{AssetMeta, Registry, RegistryPost};
 #[cfg(feature = "simplicity")]
 pub use secret_key::SecretKey;
 pub use signer::{SignOptions, Signer};
+pub use silent_payments::silent_payment_shared_secrets;
 pub use store::{JsStorage, JsStoreLink, JsTestStore};
 #[cfg(feature = "simplicity")]
 pub use tweak::Tweak;
